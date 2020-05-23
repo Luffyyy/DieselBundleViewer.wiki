@@ -5,10 +5,10 @@ Using DieselBundleViewer is fairly simple most tasks don't require much work.
 To open the game's contents, click File, Open, navigate to the assets directory of the game (Example: C:\Program Files (x86)\Steam\steamapps\common\PAYDAY 2\assets) and then simply click the only file that will appear there which would be either called bundle_db.blb (PD2/RWW2) or all.blb (PDTH).
 
 And after that, the program will load stuff. You should see something like this in the right side corner:
-![](https://imgur.com/daHqd2s)
+![](https://i.imgur.com/daHqd2s.png)
 
 After it's done your screen should look something like this:
-![](https://imgur.com/U0wzzwP)
+![](https://i.imgur.com/U0wzzwP.png)
 
 That's it!
 
