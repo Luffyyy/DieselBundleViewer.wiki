@@ -1,4 +1,3 @@
-# How to Use
 Using DieselBundleViewer is fairly simple most tasks don't require much work.
 
 ## Opening the game's content
