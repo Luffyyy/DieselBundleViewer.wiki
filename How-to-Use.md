@@ -29,5 +29,8 @@ Right click any item and click Save As to save the file as it is or Convert and 
 Extract everything by clicking Tools menu and then Extract All button. The extract pays attention to the selected bundles, if you have selected specific ones.
 
 ## Find Tool
+A powerful tool that allows you to search for files. You can match the whole name of the file, use regular expression and search a full path.
 
 ## Select Bundles Tool
+The select bundles tool allows you to select specific bundles to see their contents. Your selection also affects saving and drag dropping so use it wisely!
+Use it by selecting the bundles you wish to see select as much as you like. To go back to normal, simply uselect everything.
